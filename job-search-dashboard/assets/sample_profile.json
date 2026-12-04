@@ -1,0 +1,40 @@
+{
+ "display_name": "Sam",
+ "target_roles": [
+  "Data analyst",
+  "Product analyst",
+  "Product operations"
+ ],
+ "locations": [
+  "Remote",
+  "Hybrid near home"
+ ],
+ "search_start": "2026-02-01",
+ "goal": "Land a full-time role",
+ "inboxes": [
+  "Personal mail"
+ ],
+ "application_stores": [
+  "Spreadsheet: Job Tracker"
+ ],
+ "resume_locations": [
+  "Local folder: Documents/Job Search",
+  "Cloud drive: Resumes"
+ ],
+ "cover_letter_locations": [
+  "Same as résumés"
+ ],
+ "weekly_goal": 6,
+ "channels": [
+  "Company career pages",
+  "Job boards",
+  "Referrals"
+ ],
+ "stale_days": 90,
+ "follow_up_days": 7,
+ "exclude_companies": [],
+ "document_checks": true,
+ "refresh": "Weekly",
+ "created": "2026-11-01",
+ "updated": "2026-12-01"
+}

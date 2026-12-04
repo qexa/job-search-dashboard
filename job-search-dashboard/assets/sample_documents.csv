@@ -1,0 +1,16 @@
+title,type,company_guess,role_guess,modified,where,phones,emails,link
+Sample_Candidate_Northwind_Resume.pdf,Resume,Northwind,Senior Data Analyst,2026-11-03,Local folder,•••-0142,s•••@example.com
+Sample_Candidate_Northwind_Cover_Letter.pdf,Cover letter,Northwind,Senior Data Analyst,2026-11-03,Local folder,•••-0142,s•••@example.com
+Sample_Candidate_Copperleaf_Resume.pdf,Resume,Copperleaf,Product Manager,2026-11-24,Local folder,•••-0142,s•••@example.com
+Sample_Candidate_Quillfeather_Resume.docx,Resume,Quillfeather,Content Marketing Lead,2026-11-20,Local folder,•••-0142,s•••@example.com
+Sample_Candidate_Quillfeather_Cover_Letter.docx,Cover letter,Quillfeather,Content Marketing Lead,2026-11-20,Local folder,•••-0142,s•••@example.com
+Sample_Candidate_Tidewater_Resume.pdf,Resume,Tidewater,Operations Coordinator,2026-11-08,Cloud drive,•••-0199,s•••@example.com
+Sample_Candidate_Meridian_Resume.pdf,Resume,Meridian,Data Analyst,2026-10-20,Cloud drive,•••-0142,s•••@example.com
+Sample_Candidate_Meridian_Cover_Letter.pdf,Cover letter,Meridian,Data Analyst,2026-10-20,Cloud drive,•••-0142,s•••@example.com
+Sample_Candidate_Silverline_Resume.pdf,Resume,Silverline,Business Analyst,2026-10-02,Local folder,•••-0142,s•••@example.com
+Sample_Candidate_Harrow_Finch_Resume.pdf,Resume,Harrow Finch,Product Analyst,2026-11-17,Local folder,•••-0142,s•••@example.com
+Sample_Candidate_Lumen_Grove_Resume.pdf,Resume,Lumen Grove,Supply Chain Analyst,2026-09-08,Cloud drive,•••-0142,s•••@example.com
+Sample_Candidate_Wildflower_Resume.pdf,Resume,Wildflower,Customer Onboarding Lead,2026-10-28,Local folder,•••-0142,s•••@example.com
+Sample_Candidate_Vantage_Point_Resume.pdf,Resume,Vantage Point,Growth Analyst,2026-11-29,Local folder,•••-0142,s•••@example.com
+Sample_Candidate_Resume_Master.pdf,Resume,General,Data & Product Analyst,2026-06-01,Cloud drive,•••-0142,s•••@example.com
+Sample_Candidate_Cover_Letter_Template.docx,Cover letter,General,,2026-06-01,Cloud drive,,
